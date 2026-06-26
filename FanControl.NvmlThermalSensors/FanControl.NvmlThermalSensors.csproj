@@ -7,8 +7,8 @@
     <ProjectGuid>{74540210-5946-47FC-B366-301CD0831ABB}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>FanControl.NvThermalSensors</RootNamespace>
-    <AssemblyName>FanControl.NvThermalSensors</AssemblyName>
+    <RootNamespace>FanControl.NvmlThermalSensors</RootNamespace>
+    <AssemblyName>FanControl.NvmlThermalSensors</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <Deterministic>true</Deterministic>
